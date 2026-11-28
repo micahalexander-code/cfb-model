@@ -1,4 +1,24 @@
 {
+ "401856760": {
+  "away": "Georgia Tech",
+  "date": "20261128",
+  "dk_away_ml": 2200,
+  "dk_home_ml": -8000,
+  "dk_home_spread": -37.5,
+  "dk_total": 55.5,
+  "home": "Georgia",
+  "kickoff": "2026-11-28T20:30Z"
+ },
+ "401856764": {
+  "away": "South Carolina",
+  "date": "20261128",
+  "dk_away_ml": -270,
+  "dk_home_ml": 220,
+  "dk_home_spread": 7.0,
+  "dk_total": 43.5,
+  "home": "Clemson",
+  "kickoff": "2026-11-28T20:10Z"
+ },
  "401856869": {
   "away": "Iowa State",
   "date": "20261120",
@@ -8,6 +28,36 @@
   "dk_total": 50.5,
   "home": "Central Florida(UCF)",
   "kickoff": "2026-11-20T23:00Z"
+ },
+ "401856875": {
+  "away": "Central Florida(UCF)",
+  "date": "20261128",
+  "dk_away_ml": 110,
+  "dk_home_ml": -130,
+  "dk_home_spread": -2.5,
+  "dk_total": 45.5,
+  "home": "Colorado",
+  "kickoff": "2026-11-28T19:00Z"
+ },
+ "401856876": {
+  "away": "Cincinnati",
+  "date": "20261128",
+  "dk_away_ml": 600,
+  "dk_home_ml": -900,
+  "dk_home_spread": -17.5,
+  "dk_total": 53.5,
+  "home": "BYU",
+  "kickoff": "2026-11-28T20:30Z"
+ },
+ "401856878": {
+  "away": "Kansas State",
+  "date": "20261128",
+  "dk_away_ml": 195,
+  "dk_home_ml": -238,
+  "dk_home_spread": -6.0,
+  "dk_total": 51.5,
+  "home": "Iowa State",
+  "kickoff": "2026-11-28T19:00Z"
  },
  "401858303": {
   "away": "Clemson",
@@ -19,6 +69,36 @@
   "home": "Duke",
   "kickoff": "2026-11-21T00:30Z"
  },
+ "401858312": {
+  "away": "Duke",
+  "date": "20261128",
+  "dk_away_ml": 490,
+  "dk_home_ml": -675,
+  "dk_home_spread": -14.0,
+  "dk_total": 54.5,
+  "home": "Wake Forest",
+  "kickoff": "2026-11-28T20:30Z"
+ },
+ "401858316": {
+  "away": "SMU",
+  "date": "20261128",
+  "dk_away_ml": -285,
+  "dk_home_ml": 230,
+  "dk_home_spread": 7.0,
+  "dk_total": 59.5,
+  "home": "Stanford",
+  "kickoff": "2026-11-28T20:30Z"
+ },
+ "401858317": {
+  "away": "Virginia",
+  "date": "20261128",
+  "dk_away_ml": 105,
+  "dk_home_ml": -125,
+  "dk_home_spread": -1.5,
+  "dk_total": 49.5,
+  "home": "Virginia Tech",
+  "kickoff": "2026-11-28T20:00Z"
+ },
  "401858529": {
   "away": "Oregon",
   "date": "20261120",
@@ -28,6 +108,46 @@
   "dk_total": 42.5,
   "home": "Michigan State",
   "kickoff": "2026-11-21T01:00Z"
+ },
+ "401858539": {
+  "away": "Penn State",
+  "date": "20261128",
+  "dk_away_ml": -340,
+  "dk_home_ml": 270,
+  "dk_home_spread": 9.5,
+  "dk_total": 47.5,
+  "home": "Maryland",
+  "kickoff": "2026-11-28T20:30Z"
+ },
+ "401858542": {
+  "away": "Michigan State",
+  "date": "20261128",
+  "dk_away_ml": -130,
+  "dk_home_ml": 110,
+  "dk_home_spread": 2.5,
+  "dk_total": 45.5,
+  "home": "Rutgers",
+  "kickoff": "2026-11-28T21:15Z"
+ },
+ "401858543": {
+  "away": "Southern California",
+  "date": "20261128",
+  "dk_away_ml": -185,
+  "dk_home_ml": 154,
+  "dk_home_spread": 4.0,
+  "dk_total": 45.5,
+  "home": "UCLA",
+  "kickoff": "2026-11-28T20:30Z"
+ },
+ "401860926": {
+  "away": "Boise State",
+  "date": "20261128",
+  "dk_away_ml": -1800,
+  "dk_home_ml": 1000,
+  "dk_home_spread": 21.5,
+  "dk_total": 77.5,
+  "home": "Colorado State",
+  "kickoff": "2026-11-28T23:00Z"
  },
  "401862830": {
   "away": "Rice",
@@ -39,6 +159,46 @@
   "home": "Temple",
   "kickoff": "2026-11-20T00:30Z"
  },
+ "401862837": {
+  "away": "Florida Atlantic",
+  "date": "20261128",
+  "dk_away_ml": 130,
+  "dk_home_ml": -155,
+  "dk_home_spread": -3.0,
+  "dk_total": 58.5,
+  "home": "East Carolina",
+  "kickoff": "2026-11-28T18:00Z"
+ },
+ "401862839": {
+  "away": "Tulane",
+  "date": "20261128",
+  "dk_away_ml": 220,
+  "dk_home_ml": -270,
+  "dk_home_spread": -7.0,
+  "dk_total": 45.5,
+  "home": "South Florida",
+  "kickoff": "2026-11-28T20:30Z"
+ },
+ "401862841": {
+  "away": "Army West Point",
+  "date": "20261128",
+  "dk_away_ml": -192,
+  "dk_home_ml": 160,
+  "dk_home_spread": 4.5,
+  "dk_total": 45.5,
+  "home": "Rice",
+  "kickoff": "2026-11-28T19:00Z"
+ },
+ "401862843": {
+  "away": "UAB",
+  "date": "20261128",
+  "dk_away_ml": 124,
+  "dk_home_ml": -148,
+  "dk_home_spread": -3.0,
+  "dk_total": 45.5,
+  "home": "North Texas",
+  "kickoff": "2026-11-28T21:00Z"
+ },
  "401864545": {
   "away": "UTEP",
   "date": "20261120",
@@ -48,6 +208,16 @@
   "dk_total": 48.5,
   "home": "Air Force",
   "kickoff": "2026-11-21T01:00Z"
+ },
+ "401864550": {
+  "away": "UTEP",
+  "date": "20261128",
+  "dk_away_ml": 180,
+  "dk_home_ml": -218,
+  "dk_home_spread": -5.5,
+  "dk_total": 50.5,
+  "home": "Northern Illinois",
+  "kickoff": "2026-11-28T20:30Z"
  },
  "401866467": {
   "away": "Akron",
@@ -98,5 +268,95 @@
   "dk_total": 44.5,
   "home": "Western Michigan",
   "kickoff": "2026-11-25T00:00Z"
+ },
+ "401866475": {
+  "away": "Massachusetts",
+  "date": "20261128",
+  "dk_away_ml": 150,
+  "dk_home_ml": -180,
+  "dk_home_spread": -4.0,
+  "dk_total": 39.5,
+  "home": "Bowling Green",
+  "kickoff": "2026-11-28T20:30Z"
+ },
+ "401869939": {
+  "away": "Troy",
+  "date": "20261128",
+  "dk_away_ml": 154,
+  "dk_home_ml": -185,
+  "dk_home_spread": -3.5,
+  "dk_total": 47.5,
+  "home": "Arkansas State",
+  "kickoff": "2026-11-28T20:00Z"
+ },
+ "401869947": {
+  "away": "Coastal Carolina",
+  "date": "20261128",
+  "dk_away_ml": 625,
+  "dk_home_ml": -950,
+  "dk_home_spread": -17.5,
+  "dk_total": 54.5,
+  "home": "James Madison",
+  "kickoff": "2026-11-28T19:00Z"
+ },
+ "401869959": {
+  "away": "Louisiana-Lafayette",
+  "date": "20261128",
+  "dk_away_ml": -192,
+  "dk_home_ml": 160,
+  "dk_home_spread": 4.5,
+  "dk_total": 53.5,
+  "home": "Georgia State",
+  "kickoff": "2026-11-28T19:00Z"
+ },
+ "401870804": {
+  "away": "Kennesaw State",
+  "date": "20261128",
+  "dk_away_ml": -170,
+  "dk_home_ml": 142,
+  "dk_home_spread": 3.5,
+  "dk_total": 54.5,
+  "home": "Western Kentucky",
+  "kickoff": "2026-11-28T18:00Z"
+ },
+ "401871062": {
+  "away": "Jacksonville State",
+  "date": "20261128",
+  "dk_away_ml": 124,
+  "dk_home_ml": -148,
+  "dk_home_spread": -3.0,
+  "dk_total": 57.5,
+  "home": "Delaware",
+  "kickoff": "2026-11-28T20:30Z"
+ },
+ "401871063": {
+  "away": "Liberty",
+  "date": "20261128",
+  "dk_away_ml": -1100,
+  "dk_home_ml": 700,
+  "dk_home_spread": 19.5,
+  "dk_total": 53.5,
+  "home": "Missouri State",
+  "kickoff": "2026-11-28T19:00Z"
+ },
+ "401871082": {
+  "away": "Sam Houston State",
+  "date": "20261128",
+  "dk_away_ml": 390,
+  "dk_home_ml": -520,
+  "dk_home_spread": -12.5,
+  "dk_total": 41.5,
+  "home": "Fla. International",
+  "kickoff": "2026-11-28T19:00Z"
+ },
+ "401871083": {
+  "away": "New Mexico State",
+  "date": "20261128",
+  "dk_away_ml": 136,
+  "dk_home_ml": -162,
+  "dk_home_spread": -3.0,
+  "dk_total": 51.5,
+  "home": "Middle Tennessee",
+  "kickoff": "2026-11-28T19:00Z"
  }
 }
