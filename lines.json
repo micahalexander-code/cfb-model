@@ -863,7 +863,16 @@
  },
  "401856757": {
   "away": "Auburn",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-11-29T01:42:08+00:00",
+   "dk_home_spread": -12.5,
+   "edge": 0.78,
+   "hfa": 2.52,
+   "projected": 13.28,
+   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
+   "side": "Alabama"
+  },
   "date": "20261128",
   "home": "Alabama",
   "kickoff": "2026-11-29T00:30Z",
@@ -1111,7 +1120,16 @@
  },
  "401856763": {
   "away": "Oklahoma",
-  "close": null,
+  "close": {
+   "action": "MONEYLINE",
+   "at": "2026-11-29T01:42:08+00:00",
+   "dk_home_spread": 1.5,
+   "edge": 1.89,
+   "hfa": 2.52,
+   "projected": 0.39,
+   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
+   "side": "Missouri"
+  },
   "date": "20261128",
   "home": "Missouri",
   "kickoff": "2026-11-28T21:15Z",
@@ -1195,7 +1213,16 @@
  },
  "401856765": {
   "away": "Tennessee",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-11-29T01:42:08+00:00",
+   "dk_home_spread": 14.0,
+   "edge": -1.7,
+   "hfa": 2.52,
+   "projected": -15.7,
+   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
+   "side": "Tennessee"
+  },
   "date": "20261128",
   "home": "Vanderbilt",
   "kickoff": "2026-11-29T00:00Z",
@@ -2528,7 +2555,16 @@
  },
  "401856877": {
   "away": "Kansas",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-11-29T01:42:08+00:00",
+   "dk_home_spread": -6.0,
+   "edge": 1.87,
+   "hfa": 2.52,
+   "projected": 7.87,
+   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
+   "side": "Oklahoma State"
+  },
   "date": "20261128",
   "home": "Oklahoma State",
   "kickoff": "2026-11-28T23:15Z",
@@ -4447,7 +4483,16 @@
  },
  "401858315": {
   "away": "Pittsburgh",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-11-29T01:42:08+00:00",
+   "dk_home_spread": 10.0,
+   "edge": -0.97,
+   "hfa": 2.52,
+   "projected": -10.97,
+   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
+   "side": "Pittsburgh"
+  },
   "date": "20261128",
   "home": "California",
   "kickoff": "2026-11-29T00:30Z",
@@ -5920,7 +5965,16 @@
  },
  "401858538": {
   "away": "Purdue",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-11-29T01:42:08+00:00",
+   "dk_home_spread": -23.5,
+   "edge": -2.49,
+   "hfa": 2.52,
+   "projected": 21.01,
+   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
+   "side": "Purdue"
+  },
   "date": "20261128",
   "home": "Indiana",
   "kickoff": "2026-11-29T00:00Z",
@@ -6045,7 +6099,16 @@
  },
  "401858541": {
   "away": "Washington",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-11-29T01:42:08+00:00",
+   "dk_home_spread": -13.5,
+   "edge": 0.92,
+   "hfa": 2.52,
+   "projected": 14.42,
+   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
+   "side": "Oregon"
+  },
   "date": "20261128",
   "home": "Oregon",
   "kickoff": "2026-11-29T00:30Z",
@@ -6088,7 +6151,16 @@
  },
  "401858542": {
   "away": "Michigan State",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-11-29T01:42:08+00:00",
+   "dk_home_spread": 2.5,
+   "edge": 0.42,
+   "hfa": 2.52,
+   "projected": -2.08,
+   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
+   "side": "Rutgers"
+  },
   "date": "20261128",
   "home": "Rutgers",
   "kickoff": "2026-11-28T21:15Z",
@@ -6789,7 +6861,16 @@
  },
  "401860926": {
   "away": "Boise State",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-11-29T01:42:08+00:00",
+   "dk_home_spread": 21.5,
+   "edge": 1.18,
+   "hfa": 2.52,
+   "projected": -20.32,
+   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
+   "side": "Colorado State"
+  },
   "date": "20261128",
   "home": "Colorado State",
   "kickoff": "2026-11-28T23:00Z",
@@ -6918,7 +6999,16 @@
  },
  "401860929": {
   "away": "San Diego State",
-  "close": null,
+  "close": {
+   "action": "SKIP",
+   "at": "2026-11-29T01:42:08+00:00",
+   "dk_home_spread": -3.5,
+   "edge": -2.57,
+   "hfa": 2.52,
+   "projected": 0.93,
+   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
+   "side": null
+  },
   "date": "20261128",
   "home": "Washington State",
   "kickoff": "2026-11-28T23:30Z",
@@ -8272,7 +8362,16 @@
  },
  "401862843": {
   "away": "UAB",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-11-29T01:42:08+00:00",
+   "dk_home_spread": -3.0,
+   "edge": 7.71,
+   "hfa": 2.52,
+   "projected": 10.71,
+   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
+   "side": "North Texas"
+  },
   "date": "20261128",
   "home": "North Texas",
   "kickoff": "2026-11-28T21:00Z",
