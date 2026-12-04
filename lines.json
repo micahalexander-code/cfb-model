@@ -4655,6 +4655,17 @@
     "projected": 0.27,
     "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-04T02:59:22+00:00",
+    "check": "20261203-15",
+    "dk_home_spread": -3.0,
+    "edge": -2.73,
+    "hfa": 2.57,
+    "projected": 0.27,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": null
    }
   ]
  },
@@ -7267,36 +7278,6 @@
     "projected": -2.7,
     "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
     "side": "Wyoming"
-   }
-  ]
- },
- "401862824": {
-  "away": "Memphis",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-14T13:57:21+00:00",
-   "dk_home_spread": 4.5,
-   "edge": 1.66,
-   "hfa": 2.64,
-   "projected": -2.84,
-   "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-   "side": "South Florida"
-  },
-  "date": "20261112",
-  "home": "South Florida",
-  "kickoff": "2026-11-13T01:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-12T07:32:08+00:00",
-    "check": "20261111-22",
-    "dk_home_spread": 3.5,
-    "edge": 0.66,
-    "hfa": 2.64,
-    "projected": -2.84,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": "South Florida"
    }
   ]
  },
@@ -10004,6 +9985,17 @@
     "projected": 3.54,
     "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
     "side": "North Texas"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-04T02:59:22+00:00",
+    "check": "20261203-15",
+    "dk_home_spread": -4.5,
+    "edge": -0.96,
+    "hfa": 2.57,
+    "projected": 3.54,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": "North Texas"
    }
   ]
  },
@@ -10041,6 +10033,17 @@
     "action": "EXCLUDED",
     "at": "2026-12-03T00:09:24+00:00",
     "check": "20261202-15",
+    "dk_home_spread": -2.5,
+    "edge": -0.99,
+    "hfa": 2.57,
+    "projected": 1.51,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-04T02:59:22+00:00",
+    "check": "20261203-15",
     "dk_home_spread": -2.5,
     "edge": -0.99,
     "hfa": 2.57,
@@ -10090,6 +10093,17 @@
     "projected": 6.85,
     "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-04T02:59:22+00:00",
+    "check": "20261203-15",
+    "dk_home_spread": -14.0,
+    "edge": -7.15,
+    "hfa": 2.57,
+    "projected": 6.85,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": null
    }
   ]
  },
@@ -10133,6 +10147,17 @@
     "projected": 11.1,
     "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
     "side": "Jacksonville State"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-04T02:59:22+00:00",
+    "check": "20261203-15",
+    "dk_home_spread": -12.5,
+    "edge": -1.4,
+    "hfa": 2.57,
+    "projected": 11.1,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": "Jacksonville State"
    }
   ]
  },
@@ -10170,6 +10195,17 @@
     "action": "EXCLUDED",
     "at": "2026-12-03T00:09:24+00:00",
     "check": "20261202-15",
+    "dk_home_spread": 7.5,
+    "edge": 2.35,
+    "hfa": 2.57,
+    "projected": -5.15,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-04T02:59:22+00:00",
+    "check": "20261203-15",
     "dk_home_spread": 7.5,
     "edge": 2.35,
     "hfa": 2.57,
@@ -10219,6 +10255,17 @@
     "projected": 14.69,
     "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
     "side": "San Diego State"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-04T02:59:22+00:00",
+    "check": "20261203-15",
+    "dk_home_spread": -17.5,
+    "edge": -2.81,
+    "hfa": 2.57,
+    "projected": 14.69,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": "San Diego State"
    }
   ]
  },
@@ -10262,6 +10309,17 @@
     "projected": 5.64,
     "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-04T02:59:22+00:00",
+    "check": "20261203-15",
+    "dk_home_spread": -7.5,
+    "edge": -1.86,
+    "hfa": 2.57,
+    "projected": 5.64,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": null
    }
   ]
  },
@@ -10299,6 +10357,17 @@
     "action": "SPREAD",
     "at": "2026-12-03T00:09:24+00:00",
     "check": "20261202-15",
+    "dk_home_spread": -3.0,
+    "edge": 2.43,
+    "hfa": 2.57,
+    "projected": 5.43,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": "Georgia Southern"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-04T02:59:22+00:00",
+    "check": "20261203-15",
     "dk_home_spread": -3.0,
     "edge": 2.43,
     "hfa": 2.57,
@@ -11113,36 +11182,6 @@
     "projected": -4.43,
     "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
     "side": "Georgia State"
-   }
-  ]
- },
- "401869969": {
-  "away": "Louisiana-Lafayette",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-14T13:57:21+00:00",
-   "dk_home_spread": 10.0,
-   "edge": -3.94,
-   "hfa": 2.64,
-   "projected": -13.94,
-   "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-   "side": "Louisiana-Lafayette"
-  },
-  "date": "20261112",
-  "home": "LouisianaMonroe(ULM)",
-  "kickoff": "2026-11-13T02:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-12T07:32:08+00:00",
-    "check": "20261111-22",
-    "dk_home_spread": 10.5,
-    "edge": -3.44,
-    "hfa": 2.64,
-    "projected": -13.94,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": "Louisiana-Lafayette"
    }
   ]
  },
@@ -12336,6 +12375,17 @@
     "projected": 8.82,
     "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
     "side": "New Mexico"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-04T02:59:22+00:00",
+    "check": "20261203-15",
+    "dk_home_spread": -9.5,
+    "edge": -0.68,
+    "hfa": 2.57,
+    "projected": 8.82,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": "North Dakota State"
    }
   ]
  }
