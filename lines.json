@@ -1386,36 +1386,6 @@
    }
   ]
  },
- "401856860": {
-  "away": "Houston",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-14T13:57:21+00:00",
-   "dk_home_spread": 7.5,
-   "edge": -4.47,
-   "hfa": 2.64,
-   "projected": -11.97,
-   "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-   "side": "Houston"
-  },
-  "date": "20261113",
-  "home": "Colorado",
-  "kickoff": "2026-11-14T03:15Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-12T07:32:08+00:00",
-    "check": "20261111-22",
-    "dk_home_spread": 9.5,
-    "edge": -2.47,
-    "hfa": 2.64,
-    "projected": -11.97,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": "Houston"
-   }
-  ]
- },
  "401856861": {
   "away": "Kansas",
   "close": {
@@ -3056,36 +3026,6 @@
    }
   ]
  },
- "401858293": {
-  "away": "Florida State",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-14T13:57:21+00:00",
-   "dk_home_spread": -3.0,
-   "edge": 1.3,
-   "hfa": 2.64,
-   "projected": 4.3,
-   "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-   "side": "Pittsburgh"
-  },
-  "date": "20261113",
-  "home": "Pittsburgh",
-  "kickoff": "2026-11-14T00:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-12T07:32:08+00:00",
-    "check": "20261111-22",
-    "dk_home_spread": -3.5,
-    "edge": 0.8,
-    "hfa": 2.64,
-    "projected": 4.3,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": "Pittsburgh"
-   }
-  ]
- },
  "401858294": {
   "away": "Boston College",
   "close": {
@@ -4677,6 +4617,17 @@
     "projected": 0.27,
     "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-05T10:26:32+00:00",
+    "check": "20261204-22",
+    "dk_home_spread": -3.0,
+    "edge": -2.73,
+    "hfa": 2.57,
+    "projected": 0.27,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": null
    }
   ]
  },
@@ -5005,36 +4956,6 @@
     "projected": -12.43,
     "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
     "side": "Rutgers"
-   }
-  ]
- },
- "401858526": {
-  "away": "Illinois",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-14T13:57:21+00:00",
-   "dk_home_spread": -10.5,
-   "edge": -0.62,
-   "hfa": 2.64,
-   "projected": 9.88,
-   "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-   "side": "Illinois"
-  },
-  "date": "20261113",
-  "home": "UCLA",
-  "kickoff": "2026-11-14T02:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-12T07:32:08+00:00",
-    "check": "20261111-22",
-    "dk_home_spread": -10.0,
-    "edge": -0.12,
-    "hfa": 2.64,
-    "projected": 9.88,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": "Illinois"
    }
   ]
  },
@@ -10018,12 +9939,32 @@
     "projected": 3.54,
     "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
     "side": "North Texas"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-05T10:26:32+00:00",
+    "check": "20261204-22",
+    "dk_home_spread": -4.5,
+    "edge": -0.96,
+    "hfa": 2.57,
+    "projected": 3.54,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": "North Texas"
    }
   ]
  },
  "401869533": {
   "away": "Texas Tech",
-  "close": null,
+  "close": {
+   "action": "EXCLUDED",
+   "at": "2026-12-05T10:26:32+00:00",
+   "dk_home_spread": -1.5,
+   "edge": 0.01,
+   "hfa": 2.57,
+   "projected": 1.51,
+   "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+   "side": null
+  },
   "date": "20261204",
   "home": "Utah",
   "kickoff": "2026-12-05T01:00Z",
@@ -10148,12 +10089,32 @@
     "projected": 6.85,
     "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-05T10:26:32+00:00",
+    "check": "20261204-22",
+    "dk_home_spread": -14.0,
+    "edge": -7.15,
+    "hfa": 2.57,
+    "projected": 6.85,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": null
    }
   ]
  },
  "401869535": {
   "away": "Jacksonville State",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-12-05T10:26:32+00:00",
+   "dk_home_spread": -13.5,
+   "edge": -2.4,
+   "hfa": 2.57,
+   "projected": 11.1,
+   "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+   "side": "Jacksonville State"
+  },
   "date": "20261204",
   "home": "Liberty",
   "kickoff": "2026-12-04T23:00Z",
@@ -10278,12 +10239,32 @@
     "projected": -5.15,
     "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-05T10:26:32+00:00",
+    "check": "20261204-22",
+    "dk_home_spread": 7.5,
+    "edge": 2.35,
+    "hfa": 2.57,
+    "projected": -5.15,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": null
    }
   ]
  },
  "401869542": {
   "away": "San Diego State",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-12-05T10:26:32+00:00",
+   "dk_home_spread": -17.5,
+   "edge": -2.81,
+   "hfa": 2.57,
+   "projected": 14.69,
+   "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+   "side": "San Diego State"
+  },
   "date": "20261204",
   "home": "Boise State",
   "kickoff": "2026-12-05T01:00Z",
@@ -10408,12 +10389,32 @@
     "projected": 5.64,
     "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-05T10:26:32+00:00",
+    "check": "20261204-22",
+    "dk_home_spread": -8.5,
+    "edge": -2.86,
+    "hfa": 2.57,
+    "projected": 5.64,
+    "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+    "side": null
    }
   ]
  },
  "401869546": {
   "away": "Louisiana Tech",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-12-05T10:26:32+00:00",
+   "dk_home_spread": -3.5,
+   "edge": 1.93,
+   "hfa": 2.57,
+   "projected": 5.43,
+   "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+   "side": "Georgia Southern"
+  },
   "date": "20261204",
   "home": "Georgia Southern",
   "kickoff": "2026-12-05T00:00Z",
@@ -12436,7 +12437,16 @@
  },
  "401874049": {
   "away": "North Dakota State",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-12-05T10:26:32+00:00",
+   "dk_home_spread": -9.5,
+   "edge": -0.68,
+   "hfa": 2.57,
+   "projected": 8.82,
+   "sagarin_as_of": "NOVEMBER 28 SATURDAY - WEEK 13",
+   "side": "North Dakota State"
+  },
   "date": "20261204",
   "home": "New Mexico",
   "kickoff": "2026-12-05T02:00Z",
