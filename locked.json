@@ -299,26 +299,6 @@
   "home": "Northern Illinois",
   "kickoff": "2026-11-28T20:30Z"
  },
- "401866470": {
-  "away": "Kent State",
-  "date": "20261124",
-  "dk_away_ml": 210,
-  "dk_home_ml": -258,
-  "dk_home_spread": -7.0,
-  "dk_total": 46.5,
-  "home": "Eastern Michigan",
-  "kickoff": "2026-11-25T00:00Z"
- },
- "401866471": {
-  "away": "Miami-Ohio",
-  "date": "20261124",
-  "dk_away_ml": 164,
-  "dk_home_ml": -198,
-  "dk_home_spread": -4.0,
-  "dk_total": 44.5,
-  "home": "Western Michigan",
-  "kickoff": "2026-11-25T00:00Z"
- },
  "401866475": {
   "away": "Massachusetts",
   "date": "20261128",
