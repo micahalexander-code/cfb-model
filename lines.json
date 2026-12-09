@@ -6661,6 +6661,17 @@
     "projected": 1.19,
     "sagarin_as_of": "DECEMBER 5 SATURDAY - WEEK 14",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-09T14:33:19+00:00",
+    "check": "20261209-09",
+    "dk_home_spread": 2.5,
+    "edge": 4.0,
+    "hfa": 2.61,
+    "projected": 1.5,
+    "sagarin_as_of": "DECEMBER 5 SATURDAY - WEEK 14",
+    "side": null
    }
   ]
  },
@@ -7330,162 +7341,6 @@
     "projected": 6.38,
     "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
     "side": "Northern Illinois"
-   }
-  ]
- },
- "401866464": {
-  "away": "Ball State",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-18T01:32:41+00:00",
-   "dk_home_spread": -10.0,
-   "edge": 3.48,
-   "hfa": 2.61,
-   "projected": 13.48,
-   "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-   "side": "Ohio"
-  },
-  "date": "20261117",
-  "home": "Ohio",
-  "kickoff": "2026-11-18T00:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-15T09:45:46+00:00",
-    "check": "20261114-22",
-    "dk_home_spread": -9.5,
-    "edge": 4.15,
-    "hfa": 2.64,
-    "projected": 13.65,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": "Ohio"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-15T21:29:43+00:00",
-    "check": "20261115-15",
-    "dk_home_spread": -10.5,
-    "edge": 3.15,
-    "hfa": 2.64,
-    "projected": 13.65,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": "Ohio"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-16T08:19:33+00:00",
-    "check": "20261115-22",
-    "dk_home_spread": -10.5,
-    "edge": 2.98,
-    "hfa": 2.61,
-    "projected": 13.48,
-    "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-    "side": "Ohio"
-   }
-  ]
- },
- "401866465": {
-  "away": "Eastern Michigan",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-18T01:32:41+00:00",
-   "dk_home_spread": -18.5,
-   "edge": -1.05,
-   "hfa": 2.61,
-   "projected": 17.45,
-   "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-   "side": "Eastern Michigan"
-  },
-  "date": "20261117",
-  "home": "Western Michigan",
-  "kickoff": "2026-11-17T23:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-15T09:45:46+00:00",
-    "check": "20261114-22",
-    "dk_home_spread": -14.5,
-    "edge": 1.21,
-    "hfa": 2.64,
-    "projected": 15.71,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": "Western Michigan"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-15T21:29:43+00:00",
-    "check": "20261115-15",
-    "dk_home_spread": -14.5,
-    "edge": 1.21,
-    "hfa": 2.64,
-    "projected": 15.71,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": "Western Michigan"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-16T08:19:33+00:00",
-    "check": "20261115-22",
-    "dk_home_spread": -14.5,
-    "edge": 2.95,
-    "hfa": 2.61,
-    "projected": 17.45,
-    "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-    "side": "Western Michigan"
-   }
-  ]
- },
- "401866466": {
-  "away": "Miami-Ohio",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-18T01:32:41+00:00",
-   "dk_home_spread": 9.5,
-   "edge": -2.32,
-   "hfa": 2.61,
-   "projected": -11.82,
-   "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-   "side": "Miami-Ohio"
-  },
-  "date": "20261117",
-  "home": "Kent State",
-  "kickoff": "2026-11-18T00:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-15T09:45:46+00:00",
-    "check": "20261114-22",
-    "dk_home_spread": 8.5,
-    "edge": -0.75,
-    "hfa": 2.64,
-    "projected": -9.25,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": "Miami-Ohio"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-15T21:29:43+00:00",
-    "check": "20261115-15",
-    "dk_home_spread": 9.5,
-    "edge": 0.25,
-    "hfa": 2.64,
-    "projected": -9.25,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": "Kent State"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-16T08:19:33+00:00",
-    "check": "20261115-22",
-    "dk_home_spread": 8.5,
-    "edge": -3.32,
-    "hfa": 2.61,
-    "projected": -11.82,
-    "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-    "side": "Miami-Ohio"
    }
   ]
  },
