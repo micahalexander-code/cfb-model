@@ -6672,6 +6672,17 @@
     "projected": 1.5,
     "sagarin_as_of": "DECEMBER 5 SATURDAY - WEEK 14",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-10T05:12:59+00:00",
+    "check": "20261209-22",
+    "dk_home_spread": 2.5,
+    "edge": 4.0,
+    "hfa": 2.61,
+    "projected": 1.5,
+    "sagarin_as_of": "DECEMBER 5 SATURDAY - WEEK 14",
+    "side": null
    }
   ]
  },
@@ -7344,80 +7355,6 @@
    }
   ]
  },
- "401866467": {
-  "away": "Akron",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-19T10:04:07+00:00",
-   "dk_home_spread": -3.0,
-   "edge": 4.35,
-   "hfa": 2.61,
-   "projected": 7.35,
-   "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-   "side": "Massachusetts"
-  },
-  "date": "20261118",
-  "home": "Massachusetts",
-  "kickoff": "2026-11-19T00:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-15T09:45:46+00:00",
-    "check": "20261114-22",
-    "dk_home_spread": -2.5,
-    "edge": 4.76,
-    "hfa": 2.64,
-    "projected": 7.26,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": "Massachusetts"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-15T21:29:43+00:00",
-    "check": "20261115-15",
-    "dk_home_spread": -3.0,
-    "edge": 4.26,
-    "hfa": 2.64,
-    "projected": 7.26,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": "Massachusetts"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-16T08:19:33+00:00",
-    "check": "20261115-22",
-    "dk_home_spread": -3.0,
-    "edge": 4.35,
-    "hfa": 2.61,
-    "projected": 7.35,
-    "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-    "side": "Massachusetts"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-18T01:32:41+00:00",
-    "check": "20261117-15",
-    "dk_home_spread": -3.0,
-    "edge": 4.35,
-    "hfa": 2.61,
-    "projected": 7.35,
-    "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-    "side": "Massachusetts"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-18T21:15:48+00:00",
-    "check": "20261118-15",
-    "dk_home_spread": -3.5,
-    "edge": 3.85,
-    "hfa": 2.61,
-    "projected": 7.35,
-    "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-    "side": "Massachusetts"
-   }
-  ]
- },
  "401866468": {
   "away": "Bowling Green",
   "close": {
@@ -7500,80 +7437,6 @@
     "projected": 15.07,
     "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
     "side": "Bowling Green"
-   }
-  ]
- },
- "401866469": {
-  "away": "Central Michigan",
-  "close": {
-   "action": "SKIP",
-   "at": "2026-11-19T10:04:07+00:00",
-   "dk_home_spread": -2.5,
-   "edge": -0.34,
-   "hfa": 2.61,
-   "projected": 2.16,
-   "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-   "side": null
-  },
-  "date": "20261118",
-  "home": "Buffalo",
-  "kickoff": "2026-11-19T00:30Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SKIP",
-    "at": "2026-11-15T09:45:46+00:00",
-    "check": "20261114-22",
-    "dk_home_spread": -1.5,
-    "edge": -1.28,
-    "hfa": 2.64,
-    "projected": 0.22,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": null
-   },
-   {
-    "action": "SKIP",
-    "at": "2026-11-15T21:29:43+00:00",
-    "check": "20261115-15",
-    "dk_home_spread": -2.5,
-    "edge": -2.28,
-    "hfa": 2.64,
-    "projected": 0.22,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": null
-   },
-   {
-    "action": "SKIP",
-    "at": "2026-11-16T08:19:33+00:00",
-    "check": "20261115-22",
-    "dk_home_spread": -2.5,
-    "edge": -0.34,
-    "hfa": 2.61,
-    "projected": 2.16,
-    "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-    "side": null
-   },
-   {
-    "action": "SKIP",
-    "at": "2026-11-18T01:32:41+00:00",
-    "check": "20261117-15",
-    "dk_home_spread": -1.5,
-    "edge": 0.66,
-    "hfa": 2.61,
-    "projected": 2.16,
-    "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-    "side": null
-   },
-   {
-    "action": "SKIP",
-    "at": "2026-11-18T21:15:48+00:00",
-    "check": "20261118-15",
-    "dk_home_spread": -2.5,
-    "edge": -0.34,
-    "hfa": 2.61,
-    "projected": 2.16,
-    "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-    "side": null
    }
   ]
  },
