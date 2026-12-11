@@ -5693,80 +5693,6 @@
    }
   ]
  },
- "401862830": {
-  "away": "Rice",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-20T09:52:05+00:00",
-   "dk_home_spread": -2.5,
-   "edge": 1.15,
-   "hfa": 2.61,
-   "projected": 3.65,
-   "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-   "side": "Temple"
-  },
-  "date": "20261119",
-  "home": "Temple",
-  "kickoff": "2026-11-20T00:30Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-15T21:29:43+00:00",
-    "check": "20261115-15",
-    "dk_home_spread": -4.0,
-    "edge": 1.66,
-    "hfa": 2.64,
-    "projected": 5.66,
-    "sagarin_as_of": "NOVEMBER 7 SATURDAY - WEEK 10",
-    "side": "Temple"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-16T08:19:33+00:00",
-    "check": "20261115-22",
-    "dk_home_spread": -3.5,
-    "edge": 0.15,
-    "hfa": 2.61,
-    "projected": 3.65,
-    "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-    "side": "Temple"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-18T01:32:41+00:00",
-    "check": "20261117-15",
-    "dk_home_spread": -3.0,
-    "edge": 0.65,
-    "hfa": 2.61,
-    "projected": 3.65,
-    "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-    "side": "Temple"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-18T21:15:48+00:00",
-    "check": "20261118-15",
-    "dk_home_spread": -3.0,
-    "edge": 0.65,
-    "hfa": 2.61,
-    "projected": 3.65,
-    "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-    "side": "Temple"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-19T21:16:59+00:00",
-    "check": "20261119-15",
-    "dk_home_spread": -2.5,
-    "edge": 1.15,
-    "hfa": 2.61,
-    "projected": 3.65,
-    "sagarin_as_of": "NOVEMBER 15 SUNDAY - WEEK 11",
-    "side": "Temple"
-   }
-  ]
- },
  "401862831": {
   "away": "East Carolina",
   "close": {
@@ -6679,6 +6605,17 @@
     "check": "20261209-22",
     "dk_home_spread": 2.5,
     "edge": 4.0,
+    "hfa": 2.61,
+    "projected": 1.5,
+    "sagarin_as_of": "DECEMBER 5 SATURDAY - WEEK 14",
+    "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-11T06:29:14+00:00",
+    "check": "20261210-22",
+    "dk_home_spread": 3.0,
+    "edge": 4.5,
     "hfa": 2.61,
     "projected": 1.5,
     "sagarin_as_of": "DECEMBER 5 SATURDAY - WEEK 14",
