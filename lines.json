@@ -2364,66 +2364,6 @@
    }
   ]
  },
- "401866470": {
-  "away": "Kent State",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-25T11:02:09+00:00",
-   "dk_home_spread": -7.0,
-   "edge": 2.24,
-   "hfa": 2.52,
-   "projected": 9.24,
-   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-   "side": "Eastern Michigan"
-  },
-  "date": "20261124",
-  "home": "Eastern Michigan",
-  "kickoff": "2026-11-25T00:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-24T00:40:29+00:00",
-    "check": "20261123-15",
-    "dk_home_spread": -5.5,
-    "edge": 3.74,
-    "hfa": 2.52,
-    "projected": 9.24,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "Eastern Michigan"
-   }
-  ]
- },
- "401866471": {
-  "away": "Miami-Ohio",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-25T11:02:09+00:00",
-   "dk_home_spread": -4.0,
-   "edge": 2.88,
-   "hfa": 2.52,
-   "projected": 6.88,
-   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-   "side": "Western Michigan"
-  },
-  "date": "20261124",
-  "home": "Western Michigan",
-  "kickoff": "2026-11-25T00:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-24T00:40:29+00:00",
-    "check": "20261123-15",
-    "dk_home_spread": -6.5,
-    "edge": 0.38,
-    "hfa": 2.52,
-    "projected": 6.88,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "Western Michigan"
-   }
-  ]
- },
  "401866472": {
   "away": "Buffalo",
   "close": {
@@ -3772,6 +3712,17 @@
     "projected": -1.22,
     "sagarin_as_of": "DECEMBER 5 SATURDAY - WEEK 14",
     "side": "Indiana"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-16T21:36:14+00:00",
+    "check": "20261216-15",
+    "dk_home_spread": 1.5,
+    "edge": 1.04,
+    "hfa": 2.61,
+    "projected": -0.46,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": "BYU"
    }
   ]
  },
@@ -3793,6 +3744,17 @@
     "projected": 4.52,
     "sagarin_as_of": "DECEMBER 5 SATURDAY - WEEK 14",
     "side": "Tennessee"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-16T21:36:14+00:00",
+    "check": "20261216-15",
+    "dk_home_spread": -4.5,
+    "edge": -0.59,
+    "hfa": 2.61,
+    "projected": 3.91,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": "Iowa"
    }
   ]
  },
@@ -3813,6 +3775,17 @@
     "hfa": 2.61,
     "projected": 22.5,
     "sagarin_as_of": "DECEMBER 5 SATURDAY - WEEK 14",
+    "side": "Texas"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-16T21:36:14+00:00",
+    "check": "20261216-15",
+    "dk_home_spread": -18.5,
+    "edge": 2.63,
+    "hfa": 2.61,
+    "projected": 21.13,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
     "side": "Texas"
    }
   ]
@@ -3835,12 +3808,32 @@
     "projected": 5.8,
     "sagarin_as_of": "DECEMBER 5 SATURDAY - WEEK 14",
     "side": "Texas Tech"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-16T21:36:14+00:00",
+    "check": "20261216-15",
+    "dk_home_spread": -7.5,
+    "edge": -2.11,
+    "hfa": 2.61,
+    "projected": 5.39,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": "Texas Tech"
    }
   ]
  },
  "401874403": {
   "away": "Kennesaw State",
-  "close": null,
+  "close": {
+   "action": "EXCLUDED",
+   "at": "2026-12-16T21:36:14+00:00",
+   "dk_home_spread": -3.5,
+   "edge": 7.61,
+   "hfa": 2.61,
+   "projected": 11.11,
+   "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+   "side": null
+  },
   "date": "20261215",
   "home": "Tulsa",
   "kickoff": "2026-12-15T22:30Z",
@@ -3861,7 +3854,16 @@
  },
  "401874404": {
   "away": "Buffalo",
-  "close": null,
+  "close": {
+   "action": "EXCLUDED",
+   "at": "2026-12-16T21:36:14+00:00",
+   "dk_home_spread": -13.5,
+   "edge": -3.55,
+   "hfa": 2.61,
+   "projected": 9.95,
+   "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+   "side": null
+  },
   "date": "20261215",
   "home": "North Texas",
   "kickoff": "2026-12-16T02:00Z",
@@ -3898,6 +3900,17 @@
     "projected": 4.78,
     "sagarin_as_of": "DECEMBER 5 SATURDAY - WEEK 14",
     "side": "Florida Atlantic"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-16T21:36:14+00:00",
+    "check": "20261216-15",
+    "dk_home_spread": 2.5,
+    "edge": 6.65,
+    "hfa": 2.61,
+    "projected": 4.15,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": "Florida Atlantic"
    }
   ]
  },
@@ -3919,6 +3932,17 @@
     "projected": 21.29,
     "sagarin_as_of": "DECEMBER 5 SATURDAY - WEEK 14",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-16T21:36:14+00:00",
+    "check": "20261216-15",
+    "dk_home_spread": -16.5,
+    "edge": 2.52,
+    "hfa": 2.61,
+    "projected": 19.02,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
    }
   ]
  },
@@ -3939,6 +3963,17 @@
     "hfa": 2.61,
     "projected": 7.1,
     "sagarin_as_of": "DECEMBER 5 SATURDAY - WEEK 14",
+    "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-16T21:36:14+00:00",
+    "check": "20261216-15",
+    "dk_home_spread": -3.5,
+    "edge": 3.32,
+    "hfa": 2.61,
+    "projected": 6.82,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
     "side": null
    }
   ]
