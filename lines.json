@@ -3745,6 +3745,17 @@
     "projected": -0.46,
     "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
     "side": "BYU"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-17T22:42:17+00:00",
+    "check": "20261217-15",
+    "dk_home_spread": 1.5,
+    "edge": 1.04,
+    "hfa": 2.61,
+    "projected": -0.46,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": "BYU"
    }
   ]
  },
@@ -3795,6 +3806,17 @@
     "check": "20261217-09",
     "dk_home_spread": -4.5,
     "edge": -0.59,
+    "hfa": 2.61,
+    "projected": 3.91,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": "Iowa"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-17T22:42:17+00:00",
+    "check": "20261217-15",
+    "dk_home_spread": -4.0,
+    "edge": -0.09,
     "hfa": 2.61,
     "projected": 3.91,
     "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
@@ -3853,6 +3875,17 @@
     "projected": 21.13,
     "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
     "side": "Texas"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-17T22:42:17+00:00",
+    "check": "20261217-15",
+    "dk_home_spread": -18.5,
+    "edge": 2.63,
+    "hfa": 2.61,
+    "projected": 21.13,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": "Texas"
    }
   ]
  },
@@ -3901,6 +3934,17 @@
     "action": "SPREAD",
     "at": "2026-12-17T18:16:23+00:00",
     "check": "20261217-09",
+    "dk_home_spread": -8.5,
+    "edge": -3.11,
+    "hfa": 2.61,
+    "projected": 5.39,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": "Texas Tech"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-17T22:42:17+00:00",
+    "check": "20261217-15",
     "dk_home_spread": -8.5,
     "edge": -3.11,
     "hfa": 2.61,
@@ -4021,6 +4065,17 @@
     "projected": 4.15,
     "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
     "side": "Florida Atlantic"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-17T22:42:17+00:00",
+    "check": "20261217-15",
+    "dk_home_spread": 1.5,
+    "edge": 5.65,
+    "hfa": 2.61,
+    "projected": 4.15,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": "Florida Atlantic"
    }
   ]
  },
@@ -4069,6 +4124,17 @@
     "action": "EXCLUDED",
     "at": "2026-12-17T18:16:23+00:00",
     "check": "20261217-09",
+    "dk_home_spread": -16.5,
+    "edge": 2.52,
+    "hfa": 2.61,
+    "projected": 19.02,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-17T22:42:17+00:00",
+    "check": "20261217-15",
     "dk_home_spread": -16.5,
     "edge": 2.52,
     "hfa": 2.61,
