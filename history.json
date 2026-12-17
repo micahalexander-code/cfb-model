@@ -22381,5 +22381,40 @@
   "teaser_result": null,
   "home_rank": null,
   "away_rank": null
+ },
+ {
+  "game_id": "401932016",
+  "date": "20261216",
+  "kickoff": "2026-12-17T00:30Z",
+  "recorded_at": "2026-12-17T06:53:13+00:00",
+  "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+  "hfa": 2.61,
+  "away": "South Alabama",
+  "home": "Fresno State",
+  "neutral": true,
+  "away_rating": 57.02,
+  "home_rating": 63.84,
+  "dk_home_spread": -2.5,
+  "dk_home_ml": -135,
+  "dk_away_ml": 114,
+  "dk_total": 56.5,
+  "line_source": "closing",
+  "projected": 6.82,
+  "edge": 4.32,
+  "action": "EXCLUDED",
+  "side": null,
+  "line": null,
+  "odds": null,
+  "teaser_points": 3.0,
+  "teaser_line": null,
+  "flags": [
+   "NEUTRAL_SITE"
+  ],
+  "away_score": 7,
+  "home_score": 38,
+  "result": null,
+  "teaser_result": null,
+  "home_rank": null,
+  "away_rank": null
  }
 ]
