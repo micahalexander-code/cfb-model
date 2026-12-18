@@ -22416,5 +22416,40 @@
   "teaser_result": null,
   "home_rank": null,
   "away_rank": null
+ },
+ {
+  "game_id": "401874405",
+  "date": "20261218",
+  "kickoff": "2026-12-18T16:00Z",
+  "recorded_at": "2026-12-18T23:01:20+00:00",
+  "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+  "hfa": 2.61,
+  "away": "Connecticut",
+  "home": "Florida Atlantic",
+  "neutral": false,
+  "away_rating": 64.08,
+  "home_rating": 65.62,
+  "dk_home_spread": 1.5,
+  "dk_home_ml": 105,
+  "dk_away_ml": -125,
+  "dk_total": 68.5,
+  "line_source": "saved",
+  "projected": 4.15,
+  "edge": 5.65,
+  "action": "SPREAD",
+  "side": "Florida Atlantic",
+  "line": 1.5,
+  "odds": null,
+  "teaser_points": 3.0,
+  "teaser_line": 4.5,
+  "flags": [
+   "DISAGREE"
+  ],
+  "away_score": 42,
+  "home_score": 17,
+  "result": "LOSS",
+  "teaser_result": "LOSS",
+  "home_rank": null,
+  "away_rank": null
  }
 ]
