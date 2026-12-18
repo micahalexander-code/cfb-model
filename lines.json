@@ -256,47 +256,6 @@
    }
   ]
  },
- "401856762": {
-  "away": "Mississippi State",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-28T20:48:50+00:00",
-   "dk_home_spread": -17.5,
-   "edge": -1.6,
-   "hfa": 2.52,
-   "projected": 15.9,
-   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-   "side": "Mississippi State"
-  },
-  "date": "20261127",
-  "home": "Mississippi",
-  "kickoff": "2026-11-27T17:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-24T00:40:29+00:00",
-    "check": "20261123-15",
-    "dk_home_spread": -18.5,
-    "edge": -2.6,
-    "hfa": 2.52,
-    "projected": 15.9,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "Mississippi State"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-25T22:16:39+00:00",
-    "check": "20261125-15",
-    "dk_home_spread": -18.5,
-    "edge": -2.6,
-    "hfa": 2.52,
-    "projected": 15.9,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "Mississippi State"
-   }
-  ]
- },
  "401856763": {
   "away": "Oklahoma",
   "close": {
@@ -1118,47 +1077,6 @@
    }
   ]
  },
- "401858536": {
-  "away": "Nebraska",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-28T20:48:50+00:00",
-   "dk_home_spread": -3.5,
-   "edge": 3.32,
-   "hfa": 2.52,
-   "projected": 6.82,
-   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-   "side": "Iowa"
-  },
-  "date": "20261127",
-  "home": "Iowa",
-  "kickoff": "2026-11-27T17:08Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-24T00:40:29+00:00",
-    "check": "20261123-15",
-    "dk_home_spread": -4.5,
-    "edge": 2.32,
-    "hfa": 2.52,
-    "projected": 6.82,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "Iowa"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-25T22:16:39+00:00",
-    "check": "20261125-15",
-    "dk_home_spread": -4.5,
-    "edge": 2.32,
-    "hfa": 2.52,
-    "projected": 6.82,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "Iowa"
-   }
-  ]
- },
  "401858537": {
   "away": "Illinois",
   "close": {
@@ -1874,47 +1792,6 @@
    }
   ]
  },
- "401862840": {
-  "away": "Tulsa",
-  "close": {
-   "action": "MONEYLINE",
-   "at": "2026-11-28T20:48:50+00:00",
-   "dk_home_spread": 1.5,
-   "edge": 2.46,
-   "hfa": 2.52,
-   "projected": 0.96,
-   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-   "side": "UTSA"
-  },
-  "date": "20261127",
-  "home": "UTSA",
-  "kickoff": "2026-11-27T17:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SKIP",
-    "at": "2026-11-24T00:40:29+00:00",
-    "check": "20261123-15",
-    "dk_home_spread": -1.5,
-    "edge": -0.54,
-    "hfa": 2.52,
-    "projected": 0.96,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": null
-   },
-   {
-    "action": "SKIP",
-    "at": "2026-11-25T22:16:39+00:00",
-    "check": "20261125-15",
-    "dk_home_spread": -1.5,
-    "edge": -0.54,
-    "hfa": 2.52,
-    "projected": 0.96,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": null
-   }
-  ]
- },
  "401862841": {
   "away": "Army West Point",
   "close": {
@@ -2320,88 +2197,6 @@
     "projected": 6.38,
     "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
     "side": "Northern Illinois"
-   }
-  ]
- },
- "401866472": {
-  "away": "Buffalo",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-28T20:48:50+00:00",
-   "dk_home_spread": 7.5,
-   "edge": -3.97,
-   "hfa": 2.52,
-   "projected": -11.47,
-   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-   "side": "Buffalo"
-  },
-  "date": "20261127",
-  "home": "Akron",
-  "kickoff": "2026-11-27T17:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-24T00:40:29+00:00",
-    "check": "20261123-15",
-    "dk_home_spread": 7.5,
-    "edge": -3.97,
-    "hfa": 2.52,
-    "projected": -11.47,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "Buffalo"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-25T22:16:39+00:00",
-    "check": "20261125-15",
-    "dk_home_spread": 7.5,
-    "edge": -3.97,
-    "hfa": 2.52,
-    "projected": -11.47,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "Buffalo"
-   }
-  ]
- },
- "401866473": {
-  "away": "Toledo",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-28T20:48:50+00:00",
-   "dk_home_spread": 3.5,
-   "edge": -0.78,
-   "hfa": 2.52,
-   "projected": -4.28,
-   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-   "side": "Toledo"
-  },
-  "date": "20261127",
-  "home": "Ohio",
-  "kickoff": "2026-11-27T17:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-24T00:40:29+00:00",
-    "check": "20261123-15",
-    "dk_home_spread": 3.0,
-    "edge": -1.28,
-    "hfa": 2.52,
-    "projected": -4.28,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "Toledo"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-25T22:16:39+00:00",
-    "check": "20261125-15",
-    "dk_home_spread": 3.0,
-    "edge": -1.28,
-    "hfa": 2.52,
-    "projected": -4.28,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "Toledo"
    }
   ]
  },
@@ -4019,7 +3814,16 @@
  },
  "401874405": {
   "away": "Connecticut",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-12-18T18:00:20+00:00",
+   "dk_home_spread": 1.5,
+   "edge": 5.65,
+   "hfa": 2.61,
+   "projected": 4.15,
+   "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+   "side": "Florida Atlantic"
+  },
   "date": "20261218",
   "home": "Florida Atlantic",
   "kickoff": "2026-12-18T16:00Z",
