@@ -1,45 +1,4 @@
 {
- "401856756": {
-  "away": "Texas",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-28T20:48:50+00:00",
-   "dk_home_spread": 10.0,
-   "edge": -3.28,
-   "hfa": 2.52,
-   "projected": -13.28,
-   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-   "side": "Texas"
-  },
-  "date": "20261127",
-  "home": "Texas A&M",
-  "kickoff": "2026-11-28T00:30Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-24T00:40:29+00:00",
-    "check": "20261123-15",
-    "dk_home_spread": 11.5,
-    "edge": -1.78,
-    "hfa": 2.52,
-    "projected": -13.28,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "Texas"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-25T22:16:39+00:00",
-    "check": "20261125-15",
-    "dk_home_spread": 10.5,
-    "edge": -2.78,
-    "hfa": 2.52,
-    "projected": -13.28,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "Texas"
-   }
-  ]
- },
  "401856757": {
   "away": "Auburn",
   "close": {
@@ -618,47 +577,6 @@
     "projected": 4.37,
     "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
     "side": "Iowa State"
-   }
-  ]
- },
- "401856880": {
-  "away": "West Virginia",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-28T20:48:50+00:00",
-   "dk_home_spread": -24.5,
-   "edge": -5.47,
-   "hfa": 2.52,
-   "projected": 19.03,
-   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-   "side": "West Virginia"
-  },
-  "date": "20261127",
-  "home": "Utah",
-  "kickoff": "2026-11-28T02:00Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-24T00:40:29+00:00",
-    "check": "20261123-15",
-    "dk_home_spread": -22.5,
-    "edge": -3.47,
-    "hfa": 2.52,
-    "projected": 19.03,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "West Virginia"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-25T22:16:39+00:00",
-    "check": "20261125-15",
-    "dk_home_spread": -25.5,
-    "edge": -6.47,
-    "hfa": 2.52,
-    "projected": 19.03,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "West Virginia"
    }
   ]
  },
@@ -1353,47 +1271,6 @@
     "projected": 4.74,
     "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
     "side": "UCLA"
-   }
-  ]
- },
- "401858544": {
-  "away": "Minnesota",
-  "close": {
-   "action": "SPREAD",
-   "at": "2026-11-28T20:48:50+00:00",
-   "dk_home_spread": -8.5,
-   "edge": 2.06,
-   "hfa": 2.52,
-   "projected": 10.56,
-   "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-   "side": "Wisconsin"
-  },
-  "date": "20261127",
-  "home": "Wisconsin",
-  "kickoff": "2026-11-28T00:30Z",
-  "neutral": false,
-  "points": [
-   {
-    "action": "SPREAD",
-    "at": "2026-11-24T00:40:29+00:00",
-    "check": "20261123-15",
-    "dk_home_spread": -7.5,
-    "edge": 3.06,
-    "hfa": 2.52,
-    "projected": 10.56,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "Wisconsin"
-   },
-   {
-    "action": "SPREAD",
-    "at": "2026-11-25T22:16:39+00:00",
-    "check": "20261125-15",
-    "dk_home_spread": -7.5,
-    "edge": 3.06,
-    "hfa": 2.52,
-    "projected": 10.56,
-    "sagarin_as_of": "NOVEMBER 21 SATURDAY - WEEK 12",
-    "side": "Wisconsin"
    }
   ]
  },
@@ -3245,7 +3122,16 @@
  },
  "401874295": {
   "away": "Indiana",
-  "close": null,
+  "close": {
+   "action": "SPREAD",
+   "at": "2026-12-19T07:38:33+00:00",
+   "dk_home_spread": -1.5,
+   "edge": -1.96,
+   "hfa": 2.61,
+   "projected": -0.46,
+   "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+   "side": "Indiana"
+  },
   "date": "20261218",
   "home": "BYU",
   "kickoff": "2026-12-19T01:00Z",
@@ -3414,6 +3300,17 @@
     "projected": 3.91,
     "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
     "side": "Iowa"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-19T07:38:33+00:00",
+    "check": "20261218-22",
+    "dk_home_spread": -4.0,
+    "edge": -0.09,
+    "hfa": 2.61,
+    "projected": 3.91,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": "Iowa"
    }
   ]
  },
@@ -3495,6 +3392,17 @@
     "action": "SPREAD",
     "at": "2026-12-18T22:40:55+00:00",
     "check": "20261218-15",
+    "dk_home_spread": -17.5,
+    "edge": 3.63,
+    "hfa": 2.61,
+    "projected": 21.13,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": "Texas"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-19T07:38:33+00:00",
+    "check": "20261218-22",
     "dk_home_spread": -17.5,
     "edge": 3.63,
     "hfa": 2.61,
@@ -3584,6 +3492,17 @@
     "check": "20261218-15",
     "dk_home_spread": -8.5,
     "edge": -3.11,
+    "hfa": 2.61,
+    "projected": 5.39,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": "Texas Tech"
+   },
+   {
+    "action": "SPREAD",
+    "at": "2026-12-19T07:38:33+00:00",
+    "check": "20261218-22",
+    "dk_home_spread": -7.5,
+    "edge": -2.11,
     "hfa": 2.61,
     "projected": 5.39,
     "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
