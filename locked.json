@@ -9,6 +9,16 @@
   "home": "Texas",
   "kickoff": "2026-12-19T20:30Z"
  },
+ "401874298": {
+  "away": "Texas Tech",
+  "date": "20261219",
+  "dk_away_ml": 260,
+  "dk_home_ml": -325,
+  "dk_home_spread": -8.5,
+  "dk_total": 61.5,
+  "home": "Miami-Florida",
+  "kickoff": "2026-12-20T00:30Z"
+ },
  "401874405": {
   "away": "Connecticut",
   "date": "20261218",
