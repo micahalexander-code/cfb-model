@@ -1481,6 +1481,17 @@
     "projected": 2.49,
     "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-20T22:12:47+00:00",
+    "check": "20261220-15",
+    "dk_home_spread": 2.5,
+    "edge": 4.99,
+    "hfa": 2.61,
+    "projected": 2.49,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
    }
   ]
  },
@@ -1496,6 +1507,17 @@
     "action": "EXCLUDED",
     "at": "2026-12-20T07:48:32+00:00",
     "check": "20261219-22",
+    "dk_home_spread": -10.5,
+    "edge": -0.02,
+    "hfa": 2.61,
+    "projected": 10.48,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-20T22:12:47+00:00",
+    "check": "20261220-15",
     "dk_home_spread": -10.5,
     "edge": -0.02,
     "hfa": 2.61,
@@ -1523,6 +1545,17 @@
     "projected": 8.47,
     "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-20T22:12:47+00:00",
+    "check": "20261220-15",
+    "dk_home_spread": -8.5,
+    "edge": -0.03,
+    "hfa": 2.61,
+    "projected": 8.47,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
    }
   ]
  },
@@ -1538,6 +1571,17 @@
     "action": "EXCLUDED",
     "at": "2026-12-20T07:48:32+00:00",
     "check": "20261219-22",
+    "dk_home_spread": 3.0,
+    "edge": 3.5,
+    "hfa": 2.61,
+    "projected": 0.5,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-20T22:12:47+00:00",
+    "check": "20261220-15",
     "dk_home_spread": 3.0,
     "edge": 3.5,
     "hfa": 2.61,
@@ -1565,6 +1609,17 @@
     "projected": -2.41,
     "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-20T22:12:47+00:00",
+    "check": "20261220-15",
+    "dk_home_spread": -10.0,
+    "edge": -12.41,
+    "hfa": 2.61,
+    "projected": -2.41,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
    }
   ]
  },
@@ -1580,6 +1635,17 @@
     "action": "EXCLUDED",
     "at": "2026-12-20T07:48:32+00:00",
     "check": "20261219-22",
+    "dk_home_spread": 3.0,
+    "edge": 6.04,
+    "hfa": 2.61,
+    "projected": 3.04,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-20T22:12:47+00:00",
+    "check": "20261220-15",
     "dk_home_spread": 3.0,
     "edge": 6.04,
     "hfa": 2.61,
@@ -1607,6 +1673,17 @@
     "projected": -0.2,
     "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-20T22:12:47+00:00",
+    "check": "20261220-15",
+    "dk_home_spread": 2.5,
+    "edge": 2.3,
+    "hfa": 2.61,
+    "projected": -0.2,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
    }
   ]
  },
@@ -1622,6 +1699,17 @@
     "action": "EXCLUDED",
     "at": "2026-12-20T07:48:32+00:00",
     "check": "20261219-22",
+    "dk_home_spread": -2.5,
+    "edge": -2.02,
+    "hfa": 2.61,
+    "projected": 0.48,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-20T22:12:47+00:00",
+    "check": "20261220-15",
     "dk_home_spread": -2.5,
     "edge": -2.02,
     "hfa": 2.61,
@@ -1649,6 +1737,17 @@
     "projected": 4.97,
     "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-20T22:12:47+00:00",
+    "check": "20261220-15",
+    "dk_home_spread": -2.5,
+    "edge": 2.47,
+    "hfa": 2.61,
+    "projected": 4.97,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
    }
   ]
  },
@@ -1664,6 +1763,17 @@
     "action": "EXCLUDED",
     "at": "2026-12-20T07:48:32+00:00",
     "check": "20261219-22",
+    "dk_home_spread": 5.5,
+    "edge": 3.76,
+    "hfa": 2.61,
+    "projected": -1.74,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-20T22:12:47+00:00",
+    "check": "20261220-15",
     "dk_home_spread": 5.5,
     "edge": 3.76,
     "hfa": 2.61,
@@ -1691,6 +1801,17 @@
     "projected": 0.26,
     "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-20T22:12:47+00:00",
+    "check": "20261220-15",
+    "dk_home_spread": -6.5,
+    "edge": -6.24,
+    "hfa": 2.61,
+    "projected": 0.26,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
    }
   ]
  },
@@ -1706,6 +1827,17 @@
     "action": "EXCLUDED",
     "at": "2026-12-20T07:48:32+00:00",
     "check": "20261219-22",
+    "dk_home_spread": 3.5,
+    "edge": 3.98,
+    "hfa": 2.61,
+    "projected": 0.48,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-20T22:12:47+00:00",
+    "check": "20261220-15",
     "dk_home_spread": 3.5,
     "edge": 3.98,
     "hfa": 2.61,
@@ -1733,6 +1865,17 @@
     "projected": -0.63,
     "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
     "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-20T22:12:47+00:00",
+    "check": "20261220-15",
+    "dk_home_spread": -3.0,
+    "edge": -3.63,
+    "hfa": 2.61,
+    "projected": -0.63,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
    }
   ]
  },
@@ -1748,6 +1891,17 @@
     "action": "EXCLUDED",
     "at": "2026-12-20T07:48:32+00:00",
     "check": "20261219-22",
+    "dk_home_spread": -1.5,
+    "edge": 0.86,
+    "hfa": 2.61,
+    "projected": 2.36,
+    "sagarin_as_of": "DECEMBER 12 SATURDAY - WEEK 15",
+    "side": null
+   },
+   {
+    "action": "EXCLUDED",
+    "at": "2026-12-20T22:12:47+00:00",
+    "check": "20261220-15",
     "dk_home_spread": -1.5,
     "edge": 0.86,
     "hfa": 2.61,
