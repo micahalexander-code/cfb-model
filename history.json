@@ -22620,5 +22620,40 @@
   "teaser_result": "WIN",
   "home_rank": 7,
   "away_rank": 10
+ },
+ {
+  "game_id": "401874407",
+  "date": "20261221",
+  "kickoff": "2026-12-21T16:00Z",
+  "recorded_at": "2026-12-21T21:13:43+00:00",
+  "sagarin_as_of": "DECEMBER 19 SATURDAY - WEEK 16",
+  "hfa": 2.67,
+  "away": "Appalachian State",
+  "home": "Middle Tennessee",
+  "neutral": true,
+  "away_rating": 53.65,
+  "home_rating": 53.2,
+  "dk_home_spread": 7.0,
+  "dk_home_ml": 220,
+  "dk_away_ml": -270,
+  "dk_total": 49.5,
+  "line_source": "closing",
+  "projected": -0.45,
+  "edge": 6.55,
+  "action": "EXCLUDED",
+  "side": null,
+  "line": null,
+  "odds": null,
+  "teaser_points": 3.0,
+  "teaser_line": null,
+  "flags": [
+   "NEUTRAL_SITE"
+  ],
+  "away_score": 45,
+  "home_score": 10,
+  "result": null,
+  "teaser_result": null,
+  "home_rank": null,
+  "away_rank": null
  }
 ]
