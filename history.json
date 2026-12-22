@@ -22690,5 +22690,40 @@
   "teaser_result": null,
   "home_rank": null,
   "away_rank": null
+ },
+ {
+  "game_id": "401874409",
+  "date": "20261222",
+  "kickoff": "2026-12-22T18:30Z",
+  "recorded_at": "2026-12-22T22:17:13+00:00",
+  "sagarin_as_of": "DECEMBER 19 SATURDAY - WEEK 16",
+  "hfa": 2.67,
+  "away": "Delaware",
+  "home": "Miami-Ohio",
+  "neutral": true,
+  "away_rating": 56.45,
+  "home_rating": 59.12,
+  "dk_home_spread": 4.0,
+  "dk_home_ml": 164,
+  "dk_away_ml": -198,
+  "dk_total": 58.5,
+  "line_source": "closing",
+  "projected": 2.67,
+  "edge": 6.67,
+  "action": "EXCLUDED",
+  "side": null,
+  "line": null,
+  "odds": null,
+  "teaser_points": 3.0,
+  "teaser_line": null,
+  "flags": [
+   "NEUTRAL_SITE"
+  ],
+  "away_score": 9,
+  "home_score": 28,
+  "result": null,
+  "teaser_result": null,
+  "home_rank": null,
+  "away_rank": null
  }
 ]
