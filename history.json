@@ -22655,5 +22655,40 @@
   "teaser_result": null,
   "home_rank": null,
   "away_rank": null
+ },
+ {
+  "game_id": "401874408",
+  "date": "20261221",
+  "kickoff": "2026-12-21T19:30Z",
+  "recorded_at": "2026-12-22T02:48:37+00:00",
+  "sagarin_as_of": "DECEMBER 19 SATURDAY - WEEK 16",
+  "hfa": 2.67,
+  "away": "Western Michigan",
+  "home": "Texas State",
+  "neutral": true,
+  "away_rating": 60.54,
+  "home_rating": 71.31,
+  "dk_home_spread": -16.5,
+  "dk_home_ml": -675,
+  "dk_away_ml": 490,
+  "dk_total": 59.5,
+  "line_source": "saved",
+  "projected": 10.77,
+  "edge": -5.73,
+  "action": "EXCLUDED",
+  "side": null,
+  "line": null,
+  "odds": null,
+  "teaser_points": 3.0,
+  "teaser_line": null,
+  "flags": [
+   "NEUTRAL_SITE"
+  ],
+  "away_score": 17,
+  "home_score": 65,
+  "result": null,
+  "teaser_result": null,
+  "home_rank": null,
+  "away_rank": null
  }
 ]
