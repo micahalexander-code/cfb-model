@@ -49,6 +49,26 @@
   "home": "Georgia Southern",
   "kickoff": "2026-12-22T22:00Z"
  },
+ "401874412": {
+  "away": "Louisiana-Lafayette",
+  "date": "20261223",
+  "dk_away_ml": -238,
+  "dk_home_ml": 195,
+  "dk_home_spread": 6.5,
+  "dk_total": 48.5,
+  "home": "Jacksonville State",
+  "kickoff": "2026-12-23T19:00Z"
+ },
+ "401874413": {
+  "away": "UTSA",
+  "date": "20261223",
+  "dk_away_ml": 275,
+  "dk_home_ml": -345,
+  "dk_home_spread": -9.5,
+  "dk_total": 52.5,
+  "home": "Air Force",
+  "kickoff": "2026-12-23T22:30Z"
+ },
  "401932016": {
   "away": "South Alabama",
   "date": "20261216",
