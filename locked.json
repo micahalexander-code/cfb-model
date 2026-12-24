@@ -69,6 +69,16 @@
   "home": "Air Force",
   "kickoff": "2026-12-23T22:30Z"
  },
+ "401874415": {
+  "away": "Wyoming",
+  "date": "20261224",
+  "dk_away_ml": -122,
+  "dk_home_ml": 102,
+  "dk_home_spread": 1.5,
+  "dk_total": 46.5,
+  "home": "Tulane",
+  "kickoff": "2026-12-24T19:30Z"
+ },
  "401932016": {
   "away": "South Alabama",
   "date": "20261216",
