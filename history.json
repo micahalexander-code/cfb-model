@@ -22970,5 +22970,40 @@
   "teaser_result": null,
   "home_rank": null,
   "away_rank": null
+ },
+ {
+  "game_id": "401874416",
+  "date": "20261224",
+  "kickoff": "2026-12-25T00:00Z",
+  "recorded_at": "2026-12-25T09:55:38+00:00",
+  "sagarin_as_of": "DECEMBER 19 SATURDAY - WEEK 16",
+  "hfa": 2.67,
+  "away": "San Diego State",
+  "home": "UNLV",
+  "neutral": true,
+  "away_rating": 62.87,
+  "home_rating": 63.06,
+  "dk_home_spread": -7.0,
+  "dk_home_ml": -278,
+  "dk_away_ml": 225,
+  "dk_total": 50.5,
+  "line_source": "closing",
+  "projected": 0.19,
+  "edge": -6.81,
+  "action": "EXCLUDED",
+  "side": null,
+  "line": null,
+  "odds": null,
+  "teaser_points": 3.0,
+  "teaser_line": null,
+  "flags": [
+   "NEUTRAL_SITE"
+  ],
+  "away_score": 25,
+  "home_score": 47,
+  "result": null,
+  "teaser_result": null,
+  "home_rank": null,
+  "away_rank": null
  }
 ]
