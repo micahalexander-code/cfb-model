@@ -22935,5 +22935,40 @@
   "teaser_result": null,
   "home_rank": null,
   "away_rank": null
+ },
+ {
+  "game_id": "401874415",
+  "date": "20261224",
+  "kickoff": "2026-12-24T19:30Z",
+  "recorded_at": "2026-12-25T02:42:13+00:00",
+  "sagarin_as_of": "DECEMBER 19 SATURDAY - WEEK 16",
+  "hfa": 2.67,
+  "away": "Wyoming",
+  "home": "Tulane",
+  "neutral": true,
+  "away_rating": 57.7,
+  "home_rating": 56.68,
+  "dk_home_spread": 1.5,
+  "dk_home_ml": 102,
+  "dk_away_ml": -122,
+  "dk_total": 46.5,
+  "line_source": "closing",
+  "projected": -1.02,
+  "edge": 0.48,
+  "action": "EXCLUDED",
+  "side": null,
+  "line": null,
+  "odds": null,
+  "teaser_points": 3.0,
+  "teaser_line": null,
+  "flags": [
+   "NEUTRAL_SITE"
+  ],
+  "away_score": 34,
+  "home_score": 26,
+  "result": null,
+  "teaser_result": null,
+  "home_rank": null,
+  "away_rank": null
  }
 ]
