@@ -89,6 +89,36 @@
   "home": "UNLV",
   "kickoff": "2026-12-25T00:00Z"
  },
+ "401874417": {
+  "away": "Virginia",
+  "date": "20261226",
+  "dk_away_ml": -120,
+  "dk_home_ml": 100,
+  "dk_home_spread": 1.5,
+  "dk_total": 46.5,
+  "home": "Northwestern",
+  "kickoff": "2026-12-26T17:00Z"
+ },
+ "401874418": {
+  "away": "James Madison",
+  "date": "20261226",
+  "dk_away_ml": -425,
+  "dk_home_ml": 330,
+  "dk_home_spread": 11.5,
+  "dk_total": 47.5,
+  "home": "Pittsburgh",
+  "kickoff": "2026-12-26T19:00Z"
+ },
+ "401874419": {
+  "away": "Illinois",
+  "date": "20261226",
+  "dk_away_ml": 270,
+  "dk_home_ml": -340,
+  "dk_home_spread": -8.5,
+  "dk_total": 46.5,
+  "home": "North Carolina",
+  "kickoff": "2026-12-26T20:30Z"
+ },
  "401932016": {
   "away": "South Alabama",
   "date": "20261216",
