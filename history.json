@@ -23075,5 +23075,40 @@
   "teaser_result": null,
   "home_rank": null,
   "away_rank": null
+ },
+ {
+  "game_id": "401874419",
+  "date": "20261226",
+  "kickoff": "2026-12-26T20:30Z",
+  "recorded_at": "2026-12-27T02:44:44+00:00",
+  "sagarin_as_of": "DECEMBER 19 SATURDAY - WEEK 16",
+  "hfa": 2.67,
+  "away": "Illinois",
+  "home": "North Carolina",
+  "neutral": true,
+  "away_rating": 77.22,
+  "home_rating": 77.55,
+  "dk_home_spread": -8.5,
+  "dk_home_ml": -340,
+  "dk_away_ml": 270,
+  "dk_total": 46.5,
+  "line_source": "saved",
+  "projected": 0.33,
+  "edge": -8.17,
+  "action": "EXCLUDED",
+  "side": null,
+  "line": null,
+  "odds": null,
+  "teaser_points": 3.0,
+  "teaser_line": null,
+  "flags": [
+   "NEUTRAL_SITE"
+  ],
+  "away_score": 35,
+  "home_score": 14,
+  "result": null,
+  "teaser_result": null,
+  "home_rank": null,
+  "away_rank": null
  }
 ]
