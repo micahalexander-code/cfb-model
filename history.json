@@ -23425,5 +23425,40 @@
   "teaser_result": null,
   "home_rank": 21,
   "away_rank": 12
+ },
+ {
+  "game_id": "401874431",
+  "date": "20261231",
+  "kickoff": "2027-01-01T00:30Z",
+  "recorded_at": "2027-01-01T11:39:22+00:00",
+  "sagarin_as_of": "DECEMBER 26 SATURDAY - WEEK 18",
+  "hfa": 2.67,
+  "away": "Baylor",
+  "home": "Missouri",
+  "neutral": true,
+  "away_rating": 79.88,
+  "home_rating": 83.5,
+  "dk_home_spread": -3.0,
+  "dk_home_ml": -166,
+  "dk_away_ml": 140,
+  "dk_total": 45.5,
+  "line_source": "closing",
+  "projected": 3.62,
+  "edge": 0.62,
+  "action": "EXCLUDED",
+  "side": null,
+  "line": null,
+  "odds": null,
+  "teaser_points": 3.0,
+  "teaser_line": null,
+  "flags": [
+   "NEUTRAL_SITE"
+  ],
+  "away_score": 28,
+  "home_score": 31,
+  "result": null,
+  "teaser_result": null,
+  "home_rank": null,
+  "away_rank": null
  }
 ]
